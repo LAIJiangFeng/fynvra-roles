@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "sequence": 1,
+  "generatedAt": "2026-12-20T16:11:26.851Z",
+  "roles": [
+    {
+      "id": "example-reviewer-000001",
+      "name": "示例：代码审查员",
+      "description": "示例角色：只读审查代码改动，按严重程度列出问题和修改建议。",
+      "author": "fynvra",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "commit": "1816f3cc2b7f13a8a6a5528e99d0b6e82bc5c3fd",
+          "changelog": "首个版本。",
+          "publishedAt": "2026-12-20T16:11:26.851Z",
+          "package": {
+            "path": "packages/example-reviewer-000001/1.0.0.zip",
+            "sha256": "55c2fae79ac7cac8624fed8e348dac56341edff8cc5987798130d596956ca74e",
+            "size": 1657
+          },
+          "readme": {
+            "path": "readme/example-reviewer-000001/1.0.0.md",
+            "sha256": "cfb4141f3b489cf402895adbf3b9bcfb465414fee2bb2c5036b6f5855645dac5",
+            "size": 393
+          }
+        }
+      ]
+    }
+  ],
+  "revoked": []
+}
