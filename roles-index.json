@@ -1,7 +1,32 @@
 {
   "schemaVersion": 1,
-  "sequence": 1,
-  "generatedAt": "2026-12-20T16:11:26.851Z",
-  "roles": [],
+  "sequence": 2,
+  "generatedAt": "2026-12-20T17:06:35.492Z",
+  "roles": [
+    {
+      "id": "feishu-assistant-823646",
+      "name": "飞书助手",
+      "description": "用于链接飞书操作飞书一切事物，例如修改表格、查询文档、发送对话等",
+      "author": "LAIJiangFeng",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "commit": "7137a1f740ce4fc15021902177eae8d6f3c475fc",
+          "changelog": "首个版本。",
+          "publishedAt": "2026-12-20T17:06:35.492Z",
+          "package": {
+            "path": "packages/feishu-assistant-823646/1.0.0.zip",
+            "sha256": "5ffd766bbad7f60b56abcdb050311d8aecf434aa19fc8decd20a17b051423382",
+            "size": 1357469
+          },
+          "readme": {
+            "path": "readme/feishu-assistant-823646/1.0.0.md",
+            "sha256": "2d16c7ac71e64d47f51ad57d4ef5b9bbd67080d16a9a5fc61edbb472fb6f2a77",
+            "size": 2821
+          }
+        }
+      ]
+    }
+  ],
   "revoked": []
 }
