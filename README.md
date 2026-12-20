@@ -16,7 +16,7 @@ scripts/                           validate / check-author / build / verify / ge
 .github/workflows/                 check.yml（PR 检查）、publish.yml（发布）
 ```
 
-角色目录里只允许 `role.json`、`README.md` 和 `skills/`，其他文件会被校验拒绝。示例见 `roles/example-reviewer-000001/`。
+角色目录里只允许 `role.json`、`README.md` 和 `skills/`，其他文件会被校验拒绝。结构与字段要求见下方 [role.json](#rolejson) 及 `scripts/lib/contract.mjs`。
 
 CI 的构建产物写入 `dist` 分支：
 

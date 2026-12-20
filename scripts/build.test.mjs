@@ -55,10 +55,25 @@ test('确定性：文件时间、role.json 排版和 commit 不同，包字节�
   assert.deepEqual(JSON.parse(entry.data.toString('utf8')), validRole());
 });
 
-test('不传 commit 时取 git rev-parse HEAD（构建仓库里的示例角色）', () => {
-  const head = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: SCRIPTS }).toString().trim();
-  const { index } = build({ out: tmp() });
-  assert.ok(index.roles.length > 0);
+test('不传 commit 时取 git rev-parse HEAD（在临时注册表仓库中构建）', (t) => {
+  const { root } = makeRegistry();
+  const git = (...args) =>
+    execFileSync(
+      'git',
+      ['-c', 'user.name=t', '-c', 'user.email=t@t', '-c', 'commit.gpgsign=false', ...args],
+      { cwd: root, stdio: 'pipe' }
+    );
+  try {
+    git('init', '-q', '-b', 'main');
+  } catch {
+    t.skip('没有可用的 git');
+    return;
+  }
+  git('add', '-A');
+  git('commit', '-q', '-m', 'base');
+  const head = git('rev-parse', 'HEAD').toString().trim();
+  const { index } = build({ root, out: tmp() });
+  assert.equal(index.roles.length, 1);
   for (const r of index.roles) {
     for (const v of r.versions) assert.equal(v.commit, head);
   }
